@@ -1,0 +1,19 @@
+{
+  "name": "kite-post-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc && node serve.mjs --prepare",
+    "dev": "npm run build && node serve.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}

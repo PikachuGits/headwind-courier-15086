@@ -1,0 +1,34 @@
+## starter
+v22.22.3
+10.9.8
+
+added 3 packages, and audited 4 packages in 662ms
+
+found 0 vulnerabilities
+
+> kite-post-starter@1.0.0 build
+> tsc && node serve.mjs --prepare
+
+kite-post-starter@1.0.0
+├─┬ phaser@3.90.0
+│ └── eventemitter3@5.0.4
+└── typescript@5.8.3
+
+## solution
+v22.22.3
+10.9.8
+
+added 5 packages, and audited 6 packages in 723ms
+
+found 0 vulnerabilities
+
+> kite-post@1.0.0 build
+> tsc && node serve.mjs --prepare
+
+kite-post@1.0.0
+├─┬ phaser@3.90.0
+│ └── eventemitter3@5.0.4
+├─┬ playwright@1.66.0
+│ └── playwright-core@1.66.0
+└── typescript@5.8.3
+

@@ -1,0 +1,15 @@
+{
+  "name": "kite-post",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {"node": "22.x"},
+  "scripts": {
+    "build": "tsc && node serve.mjs --prepare",
+    "dev": "npm run build && node serve.mjs",
+    "test": "npm run build && node tests/check.mjs && node tests/browser.mjs",
+    "live": "node tests/live.mjs"
+  },
+  "dependencies": {"phaser": "3.90.0"},
+  "devDependencies": {"typescript": "5.8.3", "playwright": "1.66.0"}
+}

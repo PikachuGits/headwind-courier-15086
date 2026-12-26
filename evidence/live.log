@@ -1,0 +1,58 @@
+
+> kite-post@1.0.0 live
+> node tests/live.mjs
+
+v22.22.3 160.0.8195.19 real time
+{"ms":6,"input":"ready","mode":"title","tick":0,"x":176,"y":475,"floor":0,"wing":76,"lives":5,"stage":0,"best":0}
+{"ms":342,"input":"Enter","mode":"fly","tick":19,"x":176,"y":475,"floor":0,"wing":76,"lives":5,"stage":0,"best":0}
+{"ms":738,"input":"P freeze PASS","mode":"pause","tick":19,"x":176,"y":475,"floor":0,"wing":76,"lives":5,"stage":0,"best":0}
+{"ms":2292,"input":"ArrowRight until fall","mode":"fall","tick":111,"x":563.5257742845098,"y":766.5555555555554,"floor":-1,"wing":76,"lives":4,"stage":0,"best":0}
+{"ms":2988,"input":"respawn","mode":"fly","tick":111,"x":176,"y":475,"floor":0,"wing":76,"lives":4,"stage":0,"best":0}
+{"ms":3243,"input":"R then D down","mode":"fly","tick":14,"x":176,"y":475,"floor":0,"wing":76,"lives":5,"stage":0,"best":0}
+{"ms":3243,"input":"landed","mode":"fly","tick":14,"x":176,"y":475,"floor":0,"wing":76,"lives":5,"stage":0,"best":0}
+{"ms":3941,"input":"Space down","mode":"fly","tick":56,"x":342.1333333333331,"y":475,"floor":0,"wing":76,"lives":5,"stage":0,"best":0}
+{"ms":4206,"input":"Space up","mode":"fly","tick":72,"x":415.8670899904841,"y":386.02222222222235,"floor":-1,"wing":76,"lives":5,"stage":0,"best":0}
+{"ms":4623,"input":"landed","mode":"fly","tick":97,"x":545.8459538237427,"y":425,"floor":1,"wing":76,"lives":5,"stage":0,"best":1}
+{"ms":5207,"input":"Space down","mode":"fly","tick":132,"x":698.0245273871726,"y":425,"floor":1,"wing":76,"lives":5,"stage":0,"best":1}
+{"ms":5890,"input":"Space up","mode":"fly","tick":173,"x":915.5590600713326,"y":346.7833333333335,"floor":-1,"wing":59,"lives":5,"stage":0,"best":1}
+{"ms":6274,"input":"landed","mode":"fly","tick":196,"x":1058.5999988657657,"y":472,"floor":2,"wing":76,"lives":5,"stage":0,"best":2}
+{"ms":6640,"input":"Space down","mode":"fly","tick":218,"x":1156.0866039497155,"y":472,"floor":2,"wing":76,"lives":5,"stage":0,"best":2}
+{"ms":7656,"input":"landed","mode":"fly","tick":279,"x":1386.4502348292367,"y":420,"floor":3,"wing":76,"lives":5,"stage":0,"best":3}
+{"ms":7657,"input":"Space up","mode":"fly","tick":279,"x":1386.4502348292367,"y":420,"floor":3,"wing":76,"lives":5,"stage":0,"best":3}
+{"ms":7973,"input":"Space down","mode":"fly","tick":298,"x":1468.7835681625686,"y":420,"floor":3,"wing":76,"lives":5,"stage":0,"best":3}
+{"ms":8757,"input":"Space up","mode":"fly","tick":345,"x":1711.4855565878793,"y":349.9833333333335,"floor":-1,"wing":53,"lives":5,"stage":0,"best":3}
+{"ms":9142,"input":"landed","mode":"fly","tick":368,"x":1845.9878596151248,"y":475,"floor":4,"wing":76,"lives":5,"stage":1,"best":4}
+{"ms":10107,"input":"Space down","mode":"fly","tick":426,"x":2098.567533142837,"y":475,"floor":4,"wing":76,"lives":5,"stage":1,"best":4}
+{"ms":11207,"input":"landed","mode":"fly","tick":492,"x":2315.524539464351,"y":430,"floor":5,"wing":76,"lives":5,"stage":1,"best":5}
+{"ms":11208,"input":"Space up","mode":"fly","tick":492,"x":2315.524539464351,"y":430,"floor":5,"wing":76,"lives":5,"stage":1,"best":5}
+{"ms":11639,"input":"Space down","mode":"fly","tick":518,"x":2427.196301675048,"y":430,"floor":5,"wing":76,"lives":5,"stage":1,"best":5}
+{"ms":12339,"input":"Space up","mode":"fly","tick":560,"x":2669.8313184262624,"y":353.15000000000015,"floor":-1,"wing":58,"lives":5,"stage":1,"best":5}
+{"ms":12724,"input":"landed","mode":"fly","tick":583,"x":2833.0943846790815,"y":482,"floor":6,"wing":76,"lives":5,"stage":1,"best":6}
+{"ms":13057,"input":"Space down","mode":"fly","tick":603,"x":2924.9842350955446,"y":482,"floor":6,"wing":76,"lives":5,"stage":1,"best":6}
+{"ms":14257,"input":"landed","mode":"fly","tick":675,"x":3131.796082718941,"y":445,"floor":7,"wing":76,"lives":5,"stage":1,"best":7}
+{"ms":14258,"input":"Space up","mode":"fly","tick":675,"x":3131.796082718941,"y":445,"floor":7,"wing":76,"lives":5,"stage":1,"best":7}
+{"ms":14673,"input":"Space down","mode":"fly","tick":700,"x":3237.2234194439616,"y":445,"floor":7,"wing":76,"lives":5,"stage":1,"best":7}
+{"ms":15489,"input":"Space up","mode":"fly","tick":749,"x":3517.6818814829367,"y":377.71666666666687,"floor":-1,"wing":51,"lives":5,"stage":1,"best":7}
+{"ms":15638,"input":"landed","mode":"fly","tick":758,"x":3578.964499237848,"y":404,"floor":8,"wing":76,"lives":5,"stage":1,"best":8}
+{"ms":15939,"input":"Space down","mode":"fly","tick":776,"x":3670.752137771045,"y":404,"floor":8,"wing":76,"lives":5,"stage":1,"best":8}
+{"ms":17240,"input":"Space up","mode":"fly","tick":854,"x":3900.160696876498,"y":376.3500000000004,"floor":-1,"wing":22,"lives":5,"stage":1,"best":8}
+{"ms":17541,"input":"landed","mode":"fly","tick":872,"x":3950.8077758079203,"y":455,"floor":9,"wing":76,"lives":5,"stage":2,"best":9}
+{"ms":18473,"input":"Space down","mode":"fly","tick":928,"x":4192.933348904176,"y":455,"floor":9,"wing":76,"lives":5,"stage":2,"best":9}
+{"ms":19339,"input":"Space up","mode":"fly","tick":980,"x":4510.203762276207,"y":391.8166666666669,"floor":-1,"wing":48,"lives":5,"stage":2,"best":9}
+{"ms":19523,"input":"landed","mode":"fly","tick":991,"x":4588.474520902711,"y":427,"floor":10,"wing":76,"lives":5,"stage":2,"best":10}
+{"ms":19790,"input":"Space down","mode":"fly","tick":1007,"x":4663.0310379858365,"y":427,"floor":10,"wing":76,"lives":5,"stage":2,"best":10}
+{"ms":20723,"input":"landed","mode":"fly","tick":1063,"x":4855.776375281281,"y":369,"floor":11,"wing":76,"lives":5,"stage":2,"best":11}
+{"ms":20723,"input":"Space up","mode":"fly","tick":1063,"x":4855.776375281281,"y":369,"floor":11,"wing":76,"lives":5,"stage":2,"best":11}
+{"ms":21023,"input":"Space down","mode":"fly","tick":1081,"x":4938.388075979822,"y":369,"floor":11,"wing":76,"lives":5,"stage":2,"best":11}
+{"ms":21672,"input":"Space up","mode":"fly","tick":1120,"x":5171.509444651567,"y":288.0500000000001,"floor":-1,"wing":61,"lives":5,"stage":2,"best":11}
+{"ms":22140,"input":"landed","mode":"fly","tick":1148,"x":5371.6135366114095,"y":465,"floor":12,"wing":76,"lives":5,"stage":2,"best":12}
+{"ms":22356,"input":"Space down","mode":"fly","tick":1161,"x":5433.170053694535,"y":465,"floor":12,"wing":76,"lives":5,"stage":2,"best":12}
+{"ms":23605,"input":"landed","mode":"fly","tick":1236,"x":5632.888684980093,"y":432,"floor":13,"wing":76,"lives":5,"stage":2,"best":13}
+{"ms":23606,"input":"Space up","mode":"fly","tick":1236,"x":5632.888684980093,"y":432,"floor":13,"wing":76,"lives":5,"stage":2,"best":13}
+{"ms":23922,"input":"Space down","mode":"fly","tick":1255,"x":5711.285577746358,"y":432,"floor":13,"wing":76,"lives":5,"stage":2,"best":13}
+{"ms":24805,"input":"Space up","mode":"fly","tick":1308,"x":6029.475505410936,"y":370.18333333333356,"floor":-1,"wing":47,"lives":5,"stage":2,"best":13}
+{"ms":24922,"input":"landed","mode":"fly","tick":1315,"x":6079.301627287481,"y":386,"floor":14,"wing":76,"lives":5,"stage":2,"best":14}
+{"ms":25188,"input":"Space down","mode":"fly","tick":1331,"x":6163.927103119794,"y":386,"floor":14,"wing":76,"lives":5,"stage":2,"best":14}
+{"ms":27155,"input":"terminal","mode":"won","tick":1449,"x":6443.323364761872,"y":472,"floor":15,"wing":76,"lives":5,"stage":3,"best":15}
+{"ms":27156,"input":"Space up","mode":"won","tick":1449,"x":6443.323364761872,"y":472,"floor":15,"wing":76,"lives":5,"stage":3,"best":15}
+LIVE PASS

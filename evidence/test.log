@@ -1,0 +1,91 @@
+
+> kite-post@1.0.0 test
+> npm run build && node tests/check.mjs && node tests/browser.mjs
+
+
+> kite-post@1.0.0 build
+> tsc && node serve.mjs --prepare
+
+NODE v22.22.3 seed 6074 Enter; D held; [Space down, Space up, land, x, y] [[43,59,83,545.846,425],[119,160,182,1058.6,472],[205,267,265,1386.4502,420],[285,332,354,1845.9879,475],[413,475,477,2312.472,430],[504,546,568,2827.8225,482],[590,659,660,3128.8037,445],[687,736,744,3581.8724,404],[761,839,856,3938.8549,455],[916,968,978,4589.1952,427],[995,1049,1050,4857.4524,369],[1067,1106,1133,5363.8606,465],[1149,1221,1222,5632.0251,432],[1242,1295,1301,6077.6182,386],[1316,1401,1421,6385.0203,472]]
+{"id":"T01","input":"4-1*3","frame":0,"expected":1,"actual":1,"result":"PASS"}
+{"id":"T01","input":"zero / reverse / no time","frame":0,"expected":[0,-1,4],"actual":[0,-1,4],"result":"PASS"}
+{"id":"T02","input":"x at boundaries 355,525,1170,1325","frame":0,"expected":[0,100,100,0,-210,0],"actual":[0,100,100,0,-210,0],"result":"PASS"}
+{"id":"T02","input":"moving ledge period 264","frame":264,"expected":true,"actual":true,"result":"PASS"}
+{"id":"T03","input":"axis NaN,2,-3 invalid jump and command","frame":3,"expected":["fly",3,0,0,5,176,475,0,76],"actual":["fly",3,0,0,5,176,475,0,76],"result":"PASS"}
+{"id":"T03","input":"A held at world boundary","frame":120,"expected":10,"actual":10,"result":"PASS"}
+{"id":"T04","input":"D, jump after walking off on tick 47","frame":52,"expected":true,"actual":true,"result":"PASS"}
+{"id":"T04","input":"D, jump after walking off on tick 47","frame":53,"expected":false,"actual":false,"result":"PASS"}
+{"id":"T05","input":"D and Space plan","frame":141,"expected":[false,76,190],"actual":[false,76,190],"result":"PASS"}
+{"id":"T05","input":"D and Space plan","frame":142,"expected":[false,76,190],"actual":[false,76,190],"result":"PASS"}
+{"id":"T05","input":"D and Space plan","frame":150,"expected":[true,68,190],"actual":[true,68,190],"result":"PASS"}
+{"id":"T05","input":"D and Space plan","frame":160,"expected":[false,59,190],"actual":[false,59,190],"result":"PASS"}
+{"id":"T05","input":"D and Space plan","frame":182,"expected":[false,76,0],"actual":[false,76,0],"result":"PASS"}
+{"id":"T05","input":"D and Space plan","frame":215,"expected":[false,76,-210],"actual":[false,76,-210],"result":"PASS"}
+{"id":"T05","input":"D and Space plan","frame":235,"expected":[true,69,-210],"actual":[true,69,-210],"result":"PASS"}
+{"id":"T05","input":"final Space held past exhaustion","frame":1415,"expected":[true,0],"actual":[true,0],"result":"PASS"}
+{"id":"T05","input":"final Space held past exhaustion","frame":1416,"expected":[false,0],"actual":[false,0],"result":"PASS"}
+{"id":"T06","input":"P; 240 steps of A + jump","frame":150,"expected":true,"actual":true,"result":"PASS"}
+{"id":"T07","input":"plan to 0, D only for 87","frame":87,"expected":["fall",4,42],"actual":["fall",4,42],"result":"PASS"}
+{"id":"T07","input":"41 wait steps","frame":87,"expected":["fall",1],"actual":["fall",1],"result":"PASS"}
+{"id":"T07","input":"42nd wait step","frame":87,"expected":["fly",87,0,0,4,176,475,0,76],"actual":["fly",87,0,0,4,176,475,0,76],"result":"PASS"}
+{"id":"T07","input":"plan to 354, D only for 100","frame":454,"expected":["fall",4,42],"actual":["fall",4,42],"result":"PASS"}
+{"id":"T07","input":"41 wait steps","frame":454,"expected":["fall",1],"actual":["fall",1],"result":"PASS"}
+{"id":"T07","input":"42nd wait step","frame":454,"expected":["fly",454,1,4,4,1966,475,4,76],"actual":["fly",454,1,4,4,1966,475,4,76],"result":"PASS"}
+{"id":"T07","input":"plan to 856, D only for 105","frame":961,"expected":["fall",4,42],"actual":["fall",4,42],"result":"PASS"}
+{"id":"T07","input":"41 wait steps","frame":961,"expected":["fall",1],"actual":["fall",1],"result":"PASS"}
+{"id":"T07","input":"42nd wait step","frame":961,"expected":["fly",961,2,9,4,4072,455,9,76],"actual":["fly",961,2,9,4,4072,455,9,76],"result":"PASS"}
+{"id":"T08","input":"603 steps D","frame":603,"expected":["lost",435,0],"actual":["lost",435,0],"result":"PASS"}
+{"id":"T08","input":"jump locked","frame":604,"expected":"{\"mode\":\"lost\",\"tick\":435,\"lives\":0,\"stage\":0,\"best\":0,\"x\":563.5257742845098,\"y\":766.5555555555554,\"vx\":316.9576313131342,\"vy\":853.3333333333337,\"facing\":1,\"floor\":-1,\"wing\":76,\"open\":false,\"grace\":0,\"buffer\":0,\"delay\":42,\"landTick\":-100}","actual":"{\"mode\":\"lost\",\"tick\":435,\"lives\":0,\"stage\":0,\"best\":0,\"x\":563.5257742845098,\"y\":766.5555555555554,\"vx\":316.9576313131342,\"vy\":853.3333333333337,\"facing\":1,\"floor\":-1,\"wing\":76,\"open\":false,\"grace\":0,\"buffer\":0,\"delay\":42,\"landTick\":-100}","result":"PASS"}
+{"id":"T08","input":"R","frame":0,"expected":["fly",0,0,0,5,176,475,0,76],"actual":["fly",0,0,0,5,176,475,0,76],"result":"PASS"}
+{"id":"T08","input":"R","frame":0,"expected":["fly",0,0,0,5,176,475,0,76],"actual":["fly",0,0,0,5,176,475,0,76],"result":"PASS"}
+{"id":"T08","input":"R","frame":0,"expected":["fly",0,0,0,5,176,475,0,76],"actual":["fly",0,0,0,5,176,475,0,76],"result":"PASS"}
+{"id":"T09","input":"plan landing 1","frame":83,"expected":[545.846,425,1,83],"actual":[545.846,425,1,83],"result":"PASS"}
+{"id":"T09","input":"plan landing 2","frame":182,"expected":[1058.6,472,2,182],"actual":[1058.6,472,2,182],"result":"PASS"}
+{"id":"T09","input":"plan landing 3","frame":265,"expected":[1386.4502,420,3,265],"actual":[1386.4502,420,3,265],"result":"PASS"}
+{"id":"T09","input":"plan landing 4","frame":354,"expected":[1845.9879,475,4,354],"actual":[1845.9879,475,4,354],"result":"PASS"}
+{"id":"T09","input":"plan landing 5","frame":477,"expected":[2312.472,430,5,477],"actual":[2312.472,430,5,477],"result":"PASS"}
+{"id":"T09","input":"plan landing 6","frame":568,"expected":[2827.8225,482,6,568],"actual":[2827.8225,482,6,568],"result":"PASS"}
+{"id":"T09","input":"plan landing 7","frame":660,"expected":[3128.8037,445,7,660],"actual":[3128.8037,445,7,660],"result":"PASS"}
+{"id":"T09","input":"plan landing 8","frame":744,"expected":[3581.8724,404,8,744],"actual":[3581.8724,404,8,744],"result":"PASS"}
+{"id":"T09","input":"plan landing 9","frame":856,"expected":[3938.8549,455,9,856],"actual":[3938.8549,455,9,856],"result":"PASS"}
+{"id":"T09","input":"plan landing 10","frame":978,"expected":[4589.1952,427,10,978],"actual":[4589.1952,427,10,978],"result":"PASS"}
+{"id":"T09","input":"plan landing 11","frame":1050,"expected":[4857.4524,369,11,1050],"actual":[4857.4524,369,11,1050],"result":"PASS"}
+{"id":"T09","input":"plan landing 12","frame":1133,"expected":[5363.8606,465,12,1133],"actual":[5363.8606,465,12,1133],"result":"PASS"}
+{"id":"T09","input":"plan landing 13","frame":1222,"expected":[5632.0251,432,13,1222],"actual":[5632.0251,432,13,1222],"result":"PASS"}
+{"id":"T09","input":"plan landing 14","frame":1301,"expected":[6077.6182,386,14,1301],"actual":[6077.6182,386,14,1301],"result":"PASS"}
+{"id":"T09","input":"plan landing 15","frame":1421,"expected":[6385.0203,472,15,1421],"actual":[6385.0203,472,15,1421],"result":"PASS"}
+{"id":"T10","input":"replay twice seed 6074","frame":1421,"expected":["won",1421,3,15,5,6385.0203,472,15,76],"actual":["won",1421,3,15,5,6385.0203,472,15,76],"result":"PASS"}
+{"id":"T10","input":"second summary","frame":1421,"expected":["won",1421,3,15,5,6385.0203,472,15,76],"actual":["won",1421,3,15,5,6385.0203,472,15,76],"result":"PASS"}
+LOGIC PASS
+B0 Chromium 160.0.8195.19 v22.22.3 60 Hz, keyboard only
+{"id":"B0","input":"ready","frame":0,"expected":{"mode":"title","tick":0},"actual":{"mode":"title","tick":0}}
+{"id":"B1","input":"Enter","frame":0,"expected":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76},"actual":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76}}
+{"id":"B1","input":"Z","frame":1,"expected":{"x":176,"y":475,"floor":0},"actual":{"x":176,"y":475,"floor":0}}
+{"id":"B1","input":"A+D","frame":11,"expected":{"x":176,"vx":0},"actual":{"x":176,"vx":0}}
+{"id":"B1","input":"M","frame":12,"expected":{"muted":true},"actual":{"muted":true}}
+{"id":"B2","input":"R","frame":0,"expected":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76},"actual":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76}}
+{"id":"B2","input":"Right +87","frame":87,"expected":{"mode":"fall","lives":4,"tick":87},"actual":{"mode":"fall","lives":4,"tick":87}}
+{"id":"B2","input":"Right +42","frame":87,"expected":{"mode":"fly","tick":87,"lives":4,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76},"actual":{"mode":"fly","tick":87,"lives":4,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76}}
+{"id":"B2","input":"Right +474","frame":435,"expected":{"mode":"lost","tick":435,"lives":0},"actual":{"mode":"lost","tick":435,"lives":0}}
+{"id":"B2","input":"Enter after loss","frame":0,"expected":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76},"actual":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76}}
+{"id":"B3","input":"D landing 1","frame":83,"expected":{"tick":83,"x":545.846,"y":425,"floor":1,"lives":5},"actual":{"tick":83,"x":545.846,"y":425,"floor":1,"lives":5}}
+{"id":"B4","input":"D+Space","frame":150,"expected":{"open":true,"wing":68,"wind":190},"actual":{"open":true,"wing":68,"wind":190}}
+{"id":"B4","input":"P","frame":150,"expected":{"mode":"pause","tick":150},"actual":{"mode":"pause","tick":150}}
+B4 +100 frozen and Escape exact resume PASS
+{"id":"B3","input":"D landing 2","frame":182,"expected":{"tick":182,"x":1058.6,"y":472,"floor":2,"lives":5},"actual":{"tick":182,"x":1058.6,"y":472,"floor":2,"lives":5}}
+{"id":"B3","input":"D landing 3","frame":265,"expected":{"tick":265,"x":1386.4502,"y":420,"floor":3,"lives":5},"actual":{"tick":265,"x":1386.4502,"y":420,"floor":3,"lives":5}}
+{"id":"B3","input":"D landing 4","frame":354,"expected":{"tick":354,"x":1845.9879,"y":475,"floor":4,"lives":5},"actual":{"tick":354,"x":1845.9879,"y":475,"floor":4,"lives":5}}
+{"id":"B3","input":"D landing 5","frame":477,"expected":{"tick":477,"x":2312.472,"y":430,"floor":5,"lives":5},"actual":{"tick":477,"x":2312.472,"y":430,"floor":5,"lives":5}}
+{"id":"B3","input":"D landing 6","frame":568,"expected":{"tick":568,"x":2827.8225,"y":482,"floor":6,"lives":5},"actual":{"tick":568,"x":2827.8225,"y":482,"floor":6,"lives":5}}
+{"id":"B3","input":"D landing 7","frame":660,"expected":{"tick":660,"x":3128.8037,"y":445,"floor":7,"lives":5},"actual":{"tick":660,"x":3128.8037,"y":445,"floor":7,"lives":5}}
+{"id":"B3","input":"D landing 8","frame":744,"expected":{"tick":744,"x":3581.8724,"y":404,"floor":8,"lives":5},"actual":{"tick":744,"x":3581.8724,"y":404,"floor":8,"lives":5}}
+{"id":"B3","input":"D landing 9","frame":856,"expected":{"tick":856,"x":3938.8549,"y":455,"floor":9,"lives":5},"actual":{"tick":856,"x":3938.8549,"y":455,"floor":9,"lives":5}}
+{"id":"B3","input":"D landing 10","frame":978,"expected":{"tick":978,"x":4589.1952,"y":427,"floor":10,"lives":5},"actual":{"tick":978,"x":4589.1952,"y":427,"floor":10,"lives":5}}
+{"id":"B3","input":"D landing 11","frame":1050,"expected":{"tick":1050,"x":4857.4524,"y":369,"floor":11,"lives":5},"actual":{"tick":1050,"x":4857.4524,"y":369,"floor":11,"lives":5}}
+{"id":"B3","input":"D landing 12","frame":1133,"expected":{"tick":1133,"x":5363.8606,"y":465,"floor":12,"lives":5},"actual":{"tick":1133,"x":5363.8606,"y":465,"floor":12,"lives":5}}
+{"id":"B3","input":"D landing 13","frame":1222,"expected":{"tick":1222,"x":5632.0251,"y":432,"floor":13,"lives":5},"actual":{"tick":1222,"x":5632.0251,"y":432,"floor":13,"lives":5}}
+{"id":"B3","input":"D landing 14","frame":1301,"expected":{"tick":1301,"x":6077.6182,"y":386,"floor":14,"lives":5},"actual":{"tick":1301,"x":6077.6182,"y":386,"floor":14,"lives":5}}
+{"id":"B3","input":"D landing 15","frame":1421,"expected":{"tick":1421,"x":6385.0203,"y":472,"floor":15,"lives":5},"actual":{"tick":1421,"x":6385.0203,"y":472,"floor":15,"lives":5}}
+{"id":"B5","input":"D and Space plan","frame":1421,"expected":{"mode":"won","stage":3,"tick":1421,"best":15,"lives":5},"actual":{"mode":"won","stage":3,"tick":1421,"best":15,"lives":5}}
+{"id":"B5","input":"Enter after win","frame":0,"expected":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76},"actual":{"mode":"fly","tick":0,"lives":5,"x":176,"y":475,"stage":0,"best":0,"floor":0,"wing":76}}
+CHROMIUM PASS 1421/1421 matching snapshots

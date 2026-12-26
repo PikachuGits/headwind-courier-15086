@@ -1,0 +1,9 @@
+starter transitive eventemitter3 5.0.4 MIT 1 notices match https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.4.tgz
+starter direct phaser 3.90.0 MIT 2 notices match https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz
+starter direct typescript 5.8.3 Apache-2.0 2 notices match https://registry.npmjs.org/typescript/-/typescript-5.8.3.tgz
+solution transitive eventemitter3 5.0.4 MIT 1 notices match https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.4.tgz
+solution direct phaser 3.90.0 MIT 2 notices match https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz
+solution direct playwright 1.66.0 Apache-2.0 6 notices match https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz
+solution transitive playwright-core 1.66.0 Apache-2.0 6 notices match https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz
+solution direct typescript 5.8.3 Apache-2.0 2 notices match https://registry.npmjs.org/typescript/-/typescript-5.8.3.tgz
+AUDIT PASS
